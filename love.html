@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Little Mystery | Venkat</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+body{
+ min-height:100vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-family:'Poppins',sans-serif;
+ color:white;
+ overflow:hidden;
+ background:
+ radial-gradient(circle at 20% 20%,#642d61,transparent 45%),
+ radial-gradient(circle at 80% 80%,#40205e,transparent 45%),
+ linear-gradient(135deg,#100817,#170b25,#080711);
+}
+
+/* Animated background */
+
+.stars{
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ background-image:
+ radial-gradient(2px 2px at 20% 30%,white,transparent),
+ radial-gradient(2px 2px at 80% 20%,#ffb6d5,transparent),
+ radial-gradient(2px 2px at 50% 80%,white,transparent),
+ radial-gradient(2px 2px at 90% 70%,white,transparent);
+ background-size:180px 180px;
+ animation:twinkle 5s infinite alternate;
+}
+
+@keyframes twinkle{
+ to{opacity:.3;transform:scale(1.05)}
+}
+
+/* Floating hearts */
+
+.heart{
+ position:fixed;
+ bottom:-40px;
+ color:#ff82b2;
+ animation:float 10s linear infinite;
+ opacity:.5;
+ pointer-events:none;
+}
+
+@keyframes float{
+ 0%{transform:translateY(0) rotate(0deg);opacity:0}
+ 20%{opacity:.6}
+ 100%{transform:translateY(-120vh) rotate(360deg);opacity:0}
+}
+
+/* Main Card */
+
+.card{
+ width:90%;
+ max-width:430px;
+ padding:40px 25px;
+ text-align:center;
+ background:rgba(255,255,255,.075);
+ border:1px solid rgba(255,255,255,.18);
+ border-radius:28px;
+ backdrop-filter:blur(20px);
+ box-shadow:0 20px 80px #0009;
+ position:relative;
+ z-index:2;
+}
+
+.small{
+ color:#ffb6d5;
+ letter-spacing:4px;
+ font-size:10px;
+}
+
+h1{
+ font-family:'Playfair Display',serif;
+ font-size:36px;
+ margin:22px 0 15px;
+ line-height:1.3;
+}
+
+p{
+ color:#e8d7e2;
+ font-size:14px;
+ line-height:1.9;
+}
+
+/* Buttons */
+
+button{
+ margin-top:25px;
+ padding:14px 28px;
+ border:none;
+ border-radius:50px;
+ background:linear-gradient(120deg,#ff75aa,#c44c94);
+ color:white;
+ font-weight:600;
+ font-size:14px;
+ cursor:pointer;
+ box-shadow:0 5px 25px #ff4b9560;
+ transition:.3s;
+}
+
+button:hover{
+ transform:scale(1.07);
+ box-shadow:0 5px 35px #ff4b95a0;
+}
+
+.option{
+ display:block;
+ width:100%;
+ margin-top:12px;
+ background:#ffffff12;
+ border:1px solid #ffffff35;
+ border-radius:14px;
+ padding:13px;
+ color:white;
+ cursor:pointer;
+}
+
+.option:hover{
+ background:#ff6fae55;
+}
+
+/* Screens */
+
+.screen{
+ display:none;
+ animation:appear .8s ease;
+}
+
+.screen.active{
+ display:block;
+}
+
+@keyframes appear{
+ from{opacity:0;transform:translateY(20px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+.question{
+ font-family:'Playfair Display',serif;
+ font-size:24px;
+ margin:25px 0;
+}
+
+.final-heart{
+ font-size:65px;
+ animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+ 50%{transform:scale(1.2)}
+}
+
+/* Footer */
+
+.footer{
+ margin-top:30px;
+ padding-top:15px;
+ border-top:1px solid #ffffff20;
+ font-size:10px;
+ line-height:2;
+ color:#d8b7ca;
+ letter-spacing:1px;
+}
+
+.footer b{
+ color:#ff9fc7;
+}
+
+/* Mobile */
+
+@media(max-width:400px){
+ h1{font-size:30px}
+ .card{padding:32px 20px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="card">
+
+<!-- SCREEN 1 -->
+
+<section class="screen active" id="s1">
+
+<div class="small">A LITTLE MYSTERY ✦</div>
+
+<h1>Hey, Stranger! 🌙</h1>
+
+<p>
+Someone has something interesting to show you.<br>
+But first, you need to solve a little mystery.
+</p>
+
+<button onclick="next(2)">
+Let's Discover ✨
+</button>
+
+</section>
+
+
+<!-- SCREEN 2 -->
+
+<section class="screen" id="s2">
+
+<div class="small">QUESTION 01</div>
+
+<div class="question">
+What makes an ordinary day special?
+</div>
+
+<button class="option" onclick="next(3)">
+A beautiful sunset 🌅
+</button>
+
+<button class="option" onclick="next(3)">
+A favourite song 🎶
+</button>
+
+<button class="option" onclick="next(3)">
+An unexpected message 💌
+</button>
+
+</section>
+
+
+<!-- SCREEN 3 -->
+
+<section class="screen" id="s3">
+
+<div class="small">QUESTION 02</div>
+
+<div class="question">
+Which kind of magic do you believe in?
+</div>
+
+<button class="option" onclick="next(4)">
+Unexpected connections ✨
+</button>
+
+<button class="option" onclick="next(4)">
+Beautiful coincidences 🌸
+</button>
+
+<button class="option" onclick="next(4)">
+Little moments forever 💫
+</button>
+
+</section>
+
+
+<!-- SCREEN 4 -->
+
+<section class="screen" id="s4">
+
+<div class="small">ONE LAST THING</div>
+
+<h1>Can You Guess? 🤍</h1>
+
+<p>
+There is someone whose smile can make a normal day feel a little more beautiful.
+</p>
+
+<button onclick="next(5)">
+Reveal the Mystery ❤️
+</button>
+
+</section>
+
+
+<!-- SCREEN 5 -->
+
+<section class="screen" id="s5">
+
+<div class="final-heart">💗</div>
+
+<h1>Some People Are Different.</h1>
+
+<p>
+Somehow, you became one of those people.
+<br><br>
+
+No big words. No dramatic promises.
+<br>
+Just a little smile whenever your name appears on my screen.
+<br><br>
+
+<i>Maybe you already know who you are. 😉</i>
+</p>
+
+<button onclick="next(6)">
+One More Surprise 🌹
+</button>
+
+</section>
+
+
+<!-- SCREEN 6 -->
+
+<section class="screen" id="s6">
+
+<div class="small">A SECRET MESSAGE</div>
+
+<h1>To Someone Special 🌷</h1>
+
+<p>
+If this little page made you smile,
+then my little mission is successful.
+<br><br>
+
+Now tell me...
+<br><br>
+
+<b>Should we make more beautiful memories?</b>
+</p>
+
+<button onclick="next(7)">
+Yes, Why Not? 😊
+</button>
+
+</section>
+
+
+<!-- FINAL SCREEN -->
+
+<section class="screen" id="s7">
+
+<div class="final-heart">🌹</div>
+
+<div class="small">A LITTLE CONFESSION</div>
+
+<h1>One Last Secret...</h1>
+
+<p>
+I don't know what tomorrow holds.
+<br><br>
+
+But I know that talking to you makes today a little more special.
+<br><br>
+
+Some stories don't need a perfect beginning.
+<br>
+They just need two people willing to discover what happens next.
+<br><br>
+
+<b>So... shall we see where this story goes? 😉</b>
+</p>
+
+<button onclick="alert('You just made someone smile! ❤️')">
+Aww, That's Sweet! 💕
+</button>
+
+</section>
+
+
+<!-- COPYRIGHT -->
+
+<div class="footer">
+© 2026 Venkat. All Rights Reserved.
+<br>
+✨ Made with ❤️ by <b>Venkat</b>
+</div>
+
+</div>
+
+
+<script>
+
+/* Floating hearts */
+
+for(let i=0;i<25;i++){
+
+ let h=document.createElement("div");
+
+ h.className="heart";
+ h.innerHTML="♥";
+
+ h.style.left=Math.random()*100+"%";
+ h.style.animationDelay=Math.random()*10+"s";
+ h.style.animationDuration=(7+Math.random()*8)+"s";
+ h.style.fontSize=(12+Math.random()*25)+"px";
+
+ document.body.appendChild(h);
+
+}
+
+
+/* Page navigation */
+
+function next(n){
+
+ document.querySelectorAll('.screen').forEach(s=>{
+  s.classList.remove('active');
+ });
+
+ document.getElementById('s'+n).classList.add('active');
+
+}
+
+</script>
+
+</body>
+</html>
