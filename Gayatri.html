@@ -1,0 +1,367 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Gayatri ❤️</title>
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+body{
+ font-family:'Segoe UI',sans-serif;
+ background:linear-gradient(135deg,#16002b,#480047,#13002b);
+ color:white;
+ min-height:100vh;
+ overflow-x:hidden;
+ text-align:center;
+}
+
+body::before{
+ content:"";
+ position:fixed;
+ width:100%;
+ height:100%;
+ background:
+ radial-gradient(circle at 20% 20%,#ff4d9d55,transparent 30%),
+ radial-gradient(circle at 80% 70%,#8b5cf655,transparent 35%);
+ z-index:-1;
+}
+
+.container{
+ padding:35px 18px;
+ max-width:750px;
+ margin:auto;
+}
+
+.glow{
+ font-size:clamp(32px,8vw,55px);
+ font-weight:900;
+ background:linear-gradient(90deg,#ffb6dc,#fff,#ffd700);
+ -webkit-background-clip:text;
+ color:transparent;
+ animation:shine 3s infinite alternate;
+}
+
+@keyframes shine{
+ from{filter:drop-shadow(0 0 5px pink)}
+ to{filter:drop-shadow(0 0 20px gold)}
+}
+
+.cake{
+ font-size:95px;
+ margin:25px;
+ animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+ 50%{transform:translateY(-15px) rotate(5deg)}
+}
+
+.subtitle{
+ font-size:20px;
+ color:#ffc4e6;
+ margin:15px 0;
+}
+
+.card{
+ background:rgba(255,255,255,.09);
+ border:1px solid #ffffff35;
+ backdrop-filter:blur(15px);
+ border-radius:25px;
+ padding:28px 22px;
+ margin:25px 0;
+ box-shadow:0 10px 40px #0005;
+}
+
+h2{
+ color:#ffb6d9;
+ margin-bottom:18px;
+}
+
+.message{
+ line-height:1.9;
+ font-size:16px;
+ color:#fff0f8;
+}
+
+.highlight{
+ color:#ffd86b;
+ font-weight:bold;
+}
+
+button{
+ border:none;
+ padding:15px 28px;
+ border-radius:30px;
+ background:linear-gradient(45deg,#ff2580,#ff9b45);
+ color:white;
+ font-size:16px;
+ font-weight:bold;
+ cursor:pointer;
+ box-shadow:0 5px 25px #ff258088;
+ margin:12px;
+}
+
+button:hover{
+ transform:scale(1.07);
+}
+
+#surprise{
+ display:none;
+ color:#ffe1f2;
+ line-height:2;
+ font-size:17px;
+ margin-top:20px;
+}
+
+footer{
+ margin-top:40px;
+ padding:25px;
+ color:#ffc6e5;
+ font-size:13px;
+ border-top:1px solid #ffffff25;
+}
+
+.heart{
+ position:fixed;
+ bottom:-30px;
+ animation:float 7s linear infinite;
+ pointer-events:none;
+ z-index:-1;
+}
+
+@keyframes float{
+ to{
+  transform:translateY(-110vh) rotate(360deg);
+  opacity:0;
+ }
+}
+
+.star{
+ position:fixed;
+ color:#fff3a3;
+ animation:twinkle 2s infinite alternate;
+ pointer-events:none;
+}
+
+@keyframes twinkle{
+ to{opacity:.2;transform:scale(.5)}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div style="font-size:15px;color:#ffd6ed">
+✨ A SPECIAL DAY FOR A SPECIAL PERSON ✨
+</div>
+
+<br>
+
+<h1 class="glow">
+Happy Birthday
+</h1>
+
+<h1 style="color:#ffb4dc;font-size:42px">
+Dear Gayatri ❤️
+</h1>
+
+<div class="cake">🎂</div>
+
+<p class="subtitle">
+Today is all about YOU! 🌸
+</p>
+
+<div class="card">
+
+<h2>💖 A Little Message For You</h2>
+
+<p class="message">
+Dear Gayatri,
+
+On your special day, I wish you endless
+happiness, beautiful memories and countless
+reasons to smile.
+
+May your life always be filled with love,
+peace, success and wonderful surprises.
+
+Keep smiling, keep shining and never
+stop believing in yourself.
+
+<strong class="highlight">
+You deserve all the beautiful things
+life has to offer! ❤️
+</strong>
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🌟 A Special Advice For Your 2027</h2>
+
+<p class="message">
+
+Gayatri, 2027 is going to be another
+beautiful chapter in your life.
+
+My small advice for you...
+
+<br><br>
+
+🌸 Never compare your journey with others.
+
+<br>
+💪 Believe in yourself, even when things
+get difficult.
+
+<br>
+🎯 Set goals and work towards your dreams.
+
+<br>
+😊 Don't lose your smile for temporary
+problems.
+
+<br>
+❤️ Value the people who genuinely care
+about you.
+
+<br>
+✨ Learn from your mistakes and become
+stronger every day.
+
+<br><br>
+
+<strong class="highlight">
+May 2027 bring you more success,
+good health, happiness and everything
+your heart wishes for.
+</strong>
+
+<br><br>
+
+Don't just wish for a beautiful year...
+Make it a beautiful year!
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🎁 One More Surprise!</h2>
+
+<p class="message">
+Some wishes are written with words,
+but some come straight from the heart.
+</p>
+
+<button onclick="showSurprise()">
+Open Your Surprise 💝
+</button>
+
+<div id="surprise">
+🎉 Happy Birthday Once Again Gayatri! 🎉
+
+<br>
+
+May your every morning begin with hope,
+every day bring a reason to smile,
+and every night end with happiness.
+
+<br><br>
+
+Stay Happy. Stay Strong. Stay Blessed.
+
+<br>
+
+<strong>2027 Is Your Year! 👑❤️</strong>
+</div>
+
+</div>
+
+<h2 style="color:#ffd36d">
+🎆 Have The Most Amazing Birthday! 🎆
+</h2>
+
+<p style="margin-top:15px;color:#ffc5e4">
+With Best Wishes & Good Vibes ❤️
+</p>
+
+<footer>
+<p>Made with ❤️ and Best Wishes</p>
+<br>
+<p>© 2026 - 2027 Copyright Venkat</p>
+<p style="margin-top:8px">
+Designed & Created by <b>Venkat</b> ✨
+</p>
+</footer>
+
+</div>
+
+<script>
+
+// Floating hearts and flowers
+const emojis=["❤️","💖","🌸","✨","💕","🌹","⭐"];
+
+function createHeart(){
+ const el=document.createElement("div");
+ el.className="heart";
+ el.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
+ el.style.left=Math.random()*100+"vw";
+ el.style.fontSize=(15+Math.random()*25)+"px";
+ el.style.animationDuration=(4+Math.random()*5)+"s";
+ document.body.appendChild(el);
+
+ setTimeout(()=>el.remove(),9000);
+}
+
+setInterval(createHeart,350);
+
+// Twinkling stars
+for(let i=0;i<35;i++){
+ const star=document.createElement("div");
+ star.className="star";
+ star.innerHTML="✦";
+ star.style.left=Math.random()*100+"vw";
+ star.style.top=Math.random()*100+"vh";
+ star.style.animationDelay=Math.random()*2+"s";
+ document.body.appendChild(star);
+}
+
+// Surprise message
+function showSurprise(){
+ document.getElementById("surprise").style.display="block";
+ launchFireworks();
+}
+
+// Fireworks
+function launchFireworks(){
+ for(let i=0;i<70;i++){
+  const f=document.createElement("div");
+  f.innerHTML="✨";
+  f.style.position="fixed";
+  f.style.left=Math.random()*100+"vw";
+  f.style.top=Math.random()*100+"vh";
+  f.style.fontSize="22px";
+  f.style.pointerEvents="none";
+  f.style.zIndex="10";
+  document.body.appendChild(f);
+  setTimeout(()=>f.remove(),2000);
+ }
+}
+
+</script>
+
+</body>
+</html>
